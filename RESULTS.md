@@ -1,0 +1,56 @@
+# Results
+
+Every number below comes from the ledgers produced by the code in this repo. The US ledgers are the files written by `live_nvda.py` and scored by `score_ledger.py`. Error is mean absolute percentage error (APE): how far the forecast was from the real price, in percent of the price. Lower is better. The baseline is "price in 20 minutes equals the price now".
+
+These are paper forecasts. No trades were made.
+
+## NVIDIA, 20-minute-ahead forecasts
+
+Three full sessions with every slot scored on both price reads:
+
+| Session | Slots | Adaptive | Complex | Baseline |
+|---|---|---|---|---|
+| Nov 18 | 15 | 0.401% | 0.410% | 0.383% |
+| Nov 24 | 15 | 0.379% | 0.390% | 0.369% |
+| Nov 25 | 15 | 0.647% | 0.617% | 0.606% |
+| Nov 27 (early close) | 7 | 0.357% | 0.409% | 0.354% |
+
+So a typical forecast lands within about 0.35% to 0.65% of the real price 20 minutes out. On those same sessions the baseline is about as close, so I'm not claiming an edge over it yet.
+
+### Closest individual calls (Adaptive)
+
+| Target | Forecast | Actual | Error |
+|---|---|---|---|
+| Nov 25, 11:55 ET | $141.87 | $141.88 | 0.007% |
+| Nov 18, 13:55 ET | $152.13 | $152.21 | 0.053% |
+| Nov 27, 12:55 ET | $149.16 | $149.24 | 0.054% |
+| Nov 27, 11:55 ET | $149.30 | $149.48 | 0.120% |
+| Nov 25, 11:35 ET | $142.23 | $142.03 | 0.141% |
+
+On Nov 25 both models beat the baseline on 6 of 15 slots. The 11:55 ET call above was closer than the baseline's $142.03 (0.106%).
+
+## India, next-day open forecasts
+
+Both models forecast every NSE equity stock with enough history. About 2,036 of the 2,419 symbols scored. On Nov 27 I checked the forecasts against the actual opens.
+
+Tightest misses between forecast and actual open:
+
+| Stock | Miss |
+|---|---|
+| Thomas Scott | 0.06% |
+| Dalmia Bharat | 0.09% |
+| Avadh Sugar | 0.17% |
+| ACE | 0.18% |
+| Siemens Energy | 0.30% |
+
+Biggest directional hit: Jupiter Wagons. The forecast was +3.0% on the open and the stock opened +5.6%, so the direction and the size of the move were right.
+
+Equal money across the 21 candidates at the previous close would have been up about 0.7% at the open (16 up, 5 down). That is one session before costs and it faded during the day, so I only treat it as a good first read.
+
+## What the numbers do not show
+
+- Across the full India list the average miss was 1.04% against 1.03% for "open equals last close". That is a tie.
+- In the US, the NVIDIA models are level with the baseline over the scored sessions, with no demonstrated edge after trading costs. Early holdout and walk-forward tests pointed in opposite directions, so I treat them as noise.
+- The sample is small, a handful of sessions, so the gaps are within what luck explains.
+
+I'm publishing these as a working record. The aim is to get the models measurably better than the baseline and keep every result visible while it happens. TRAINING.md covers how.
