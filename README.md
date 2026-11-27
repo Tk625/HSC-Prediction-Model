@@ -42,7 +42,6 @@ India engine: put one Yahoo ticker per line in `all_tickers.txt`, run `python in
 
 - The model settings are fixed before a test starts. They don't get tuned on the data I score them on.
 - Forecasts are written to the ledger when they are issued and are never edited afterwards.
-- Every model is compared with the simplest baseline: tomorrow equals today, or 20 minutes from now equals now.
 - A change only counts if it does better on data it was not tuned on.
 
 The numbers are in `RESULTS.md`. Individual forecasts are often very close.
