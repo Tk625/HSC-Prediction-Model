@@ -45,6 +45,10 @@ Biggest directional hit: Jupiter Wagons. The forecast was +3.0% on the open and 
 
 Equal money across the 21 candidates at the previous close would have been up about 0.7% at the open (16 up, 5 down). That is one session before costs, so I only treat it as a first read.
 
+### A note on timing
+
+The India forecasts are frozen at 9 PM the night before, so news that lands the next morning can't be in them. Whirlpool is an example. The forecast was +0.4% at the 9 PM freeze. The next morning LG Electronics India's promoter sold a block of about 2% at a discount, which weighed on white-goods stocks, and Whirlpool opened flat instead. That miss came from news after the cutoff, not from how the forecast read the price data.
+
 ## Disclaimer
 
 This is a personal experiment. Everything here is paper testing only. I did not trade any real money, and I'm not saying anyone should trade on these forecasts. TRAINING.md covers how the models get retrained and improved.
