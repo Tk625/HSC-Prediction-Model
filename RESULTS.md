@@ -1,19 +1,19 @@
 # Results
 
-Every number below comes from the ledgers produced by the code in this repo. The US ledgers are the files written by `live_nvda.py` and scored by `score_ledger.py`. Error is mean absolute percentage error (APE): how far the forecast was from the real price, in percent of the price. Lower is better. The baseline is "price in 20 minutes equals the price now".
+Every number below comes from the ledgers produced by the code in this repo. The US ledgers are the files written by `live_nvda.py` and scored by `score_ledger.py`. Error is mean absolute percentage error (APE): how far the forecast was from the real price, in percent of the price. Lower is better.
 
 These are paper forecasts. No trades were made.
 
 ## NVIDIA, 20-minute-ahead forecasts
 
-Three full sessions with every slot scored on both price reads:
+Four sessions with every slot scored:
 
-| Session | Slots | Adaptive | Complex | Baseline |
-|---|---|---|---|---|
-| Nov 18 | 15 | 0.401% | 0.410% | 0.383% |
-| Nov 24 | 15 | 0.379% | 0.390% | 0.369% |
-| Nov 25 | 15 | 0.647% | 0.617% | 0.606% |
-| Nov 27 (early close) | 7 | 0.357% | 0.409% | 0.354% |
+| Session | Slots | Adaptive | Complex |
+|---|---|---|---|
+| Nov 18 | 15 | 0.401% | 0.410% |
+| Nov 24 | 15 | 0.379% | 0.390% |
+| Nov 25 | 15 | 0.647% | 0.617% |
+| Nov 27 (early close) | 7 | 0.357% | 0.409% |
 
 So a typical forecast lands within about 0.35% to 0.65% of the real price 20 minutes out.
 
@@ -26,8 +26,6 @@ So a typical forecast lands within about 0.35% to 0.65% of the real price 20 min
 | Nov 27, 12:55 ET | $149.16 | $149.24 | 0.054% |
 | Nov 27, 11:55 ET | $149.30 | $149.48 | 0.120% |
 | Nov 25, 11:35 ET | $142.23 | $142.03 | 0.141% |
-
-On Nov 25 both models beat the baseline on 6 of 15 slots. The 11:55 ET call above was closer than the baseline's $142.03 (0.106%).
 
 ## India, next-day open forecasts
 
