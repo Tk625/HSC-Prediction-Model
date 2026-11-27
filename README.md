@@ -9,7 +9,7 @@ Both engines use the same two models.
 
 **Adaptive** uses 22 to 23 price, volume and volatility inputs. **Complex** adds a handful of extra inputs on top (RSI, distance from recent highs and lows, skew, recent max return for the India engine; same-time-yesterday move and first-30-minute move for the US engine). Each is a gradient boosted tree model with the same fixed settings, trained on recent history and refit on a schedule.
 
-Everything here is paper testing. No real money was traded. Nothing in this repo is financial advice.
+This is a personal experiment. Everything here is paper testing only, no real money was traded, and I'm not saying anyone should trade on this.
 
 ## Layout
 
@@ -45,7 +45,7 @@ India engine: put one Yahoo ticker per line in `all_tickers.txt`, run `python in
 - Every model is compared with the simplest baseline: tomorrow equals today, or 20 minutes from now equals now.
 - A change only counts if it does better on data it was not tuned on.
 
-The honest read so far is in `RESULTS.md`. The short version: individual forecasts are often very close, and the models are about level with the simple baseline on average. I'd rather say that than oversell it.
+The numbers are in `RESULTS.md`. Individual forecasts are often very close.
 
 ## License
 
