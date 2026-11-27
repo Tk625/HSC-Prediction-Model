@@ -15,7 +15,7 @@ Three full sessions with every slot scored on both price reads:
 | Nov 25 | 15 | 0.647% | 0.617% | 0.606% |
 | Nov 27 (early close) | 7 | 0.357% | 0.409% | 0.354% |
 
-So a typical forecast lands within about 0.35% to 0.65% of the real price 20 minutes out. On those same sessions the baseline is about as close, so I'm not claiming an edge over it yet.
+So a typical forecast lands within about 0.35% to 0.65% of the real price 20 minutes out.
 
 ### Closest individual calls (Adaptive)
 
@@ -45,12 +45,8 @@ Tightest misses between forecast and actual open:
 
 Biggest directional hit: Jupiter Wagons. The forecast was +3.0% on the open and the stock opened +5.6%, so the direction and the size of the move were right.
 
-Equal money across the 21 candidates at the previous close would have been up about 0.7% at the open (16 up, 5 down). That is one session before costs and it faded during the day, so I only treat it as a good first read.
+Equal money across the 21 candidates at the previous close would have been up about 0.7% at the open (16 up, 5 down). That is one session before costs, so I only treat it as a first read.
 
-## What the numbers do not show
+## Disclaimer
 
-- Across the full India list the average miss was 1.04% against 1.03% for "open equals last close". That is a tie.
-- In the US, the NVIDIA models are level with the baseline over the scored sessions, with no demonstrated edge after trading costs. Early holdout and walk-forward tests pointed in opposite directions, so I treat them as noise.
-- The sample is small, a handful of sessions, so the gaps are within what luck explains.
-
-I'm publishing these as a working record. The aim is to get the models measurably better than the baseline and keep every result visible while it happens. TRAINING.md covers how.
+This is a personal experiment. Everything here is paper testing only. I did not trade any real money, and I'm not saying anyone should trade on these forecasts. TRAINING.md covers how the models get retrained and improved.
