@@ -49,6 +49,8 @@ Equal money across the 21 candidates at the previous close would have been up ab
 
 The India forecasts are frozen at 9 PM the night before, so news that lands the next morning can't be in them. Whirlpool is an example. The forecast was +0.4% at the 9 PM freeze. The next morning LG Electronics India's promoter sold a block of about 2% at a discount, which weighed on white-goods stocks, and Whirlpool opened flat instead. That miss came from news after the cutoff, not from how the forecast read the price data.
 
+The freeze cuts both ways. Anything that happens after 9 PM, like morning news, overnight global moves or early sentiment, can push the open away from the forecast in either direction, and the forecast can't see any of it. I only have a verified cause for the Whirlpool miss, so I'm not putting reasons on the other results.
+
 ## Disclaimer
 
 This is a personal experiment. Everything here is paper testing only. I did not trade any real money, and I'm not saying anyone should trade on these forecasts. TRAINING.md covers how the models get retrained and improved.
