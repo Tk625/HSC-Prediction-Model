@@ -47,9 +47,9 @@ Equal money across the 21 candidates at the previous close would have been up ab
 
 ### A note on timing
 
-The India forecasts are frozen at 9 PM the night before, so news that lands the next morning can't be in them. Whirlpool is an example. The forecast was +0.4% at the 9 PM freeze. The next morning LG Electronics India's promoter sold a block of about 2% at a discount, which weighed on white-goods stocks, and Whirlpool opened flat instead. That miss came from news after the cutoff, not from how the forecast read the price data.
+The India forecasts are frozen at 9 PM the night before, so anything that happens after that can't be in them. Whirlpool is an example I looked at. The forecast was +0.4% at the 9 PM freeze and the stock opened +0.1%. A sale of about 2% of LG Electronics India by its promoter was reported at 6:39 PM on Nov 25, before the freeze, and it was executed the next morning. It may have been sector context for white-goods stocks that day, but I haven't established that it caused the miss.
 
-The freeze cuts both ways. Anything that happens after 9 PM, like morning news, overnight global moves or early sentiment, can push the open away from the forecast in either direction, and the forecast can't see any of it. I only have a verified cause for the Whirlpool miss, so I'm not putting reasons on the other results.
+The freeze cuts both ways. Anything after 9 PM, like morning news, overnight global moves or early sentiment, can push the open away from the forecast in either direction, and the forecast can't see any of it. I don't have a verified cause for any of the misses, so I'm not putting reasons on the results.
 
 ## Disclaimer
 
